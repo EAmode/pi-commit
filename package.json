@@ -1,9 +1,10 @@
 {
   "name": "@eamode/pi-commit",
+  "author": "EA Mode LLC",
   "version": "1.5.0",
   "description": "pi extension for automatic changelog-friendly Conventional Commits with submodule support.",
   "type": "module",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+ssh://git@github.com/EAmode/pi-commit.git"
